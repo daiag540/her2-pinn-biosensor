@@ -1,0 +1,5 @@
+# Keep the instrument exports and the processed table byte-exact: no EOL
+# conversion, so the sha256 digests in MANIFEST.md verify on any platform.
+data/raw/*.txt -text
+data/processed/*.csv -text
+results/*.csv -text

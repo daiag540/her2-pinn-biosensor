@@ -1,0 +1,11 @@
+[2026-12-01 10:11:31,714][INFO] Epoch    0 | Total: 3.6730 | Data: 2.05745 | Cottrell: 0.09811 | Phase: 0.63454 | Deriv: 0.00004 | D: 1.00e-06 cm2/s | Qc: 0.3000 mC
+[2026-12-01 10:11:34,862][INFO] Epoch  500 | Total: 0.1292 | Data: 0.01485 | Cottrell: 0.00774 | Phase: 0.03698 | Deriv: 0.00057 | D: 2.63e-06 cm2/s | Qc: 0.6975 mC
+[2026-12-01 10:11:37,925][INFO] Epoch 1000 | Total: 0.0589 | Data: 0.01185 | Cottrell: 0.00227 | Phase: 0.02441 | Deriv: 0.00052 | D: 3.30e-06 cm2/s | Qc: 0.7428 mC
+[2026-12-01 10:11:41,325][INFO] Epoch 1500 | Total: 0.0555 | Data: 0.01299 | Cottrell: 0.00203 | Phase: 0.02220 | Deriv: 0.00053 | D: 3.42e-06 cm2/s | Qc: 0.7444 mC
+[2026-12-01 10:11:44,839][INFO] Epoch 2000 | Total: 0.0533 | Data: 0.01368 | Cottrell: 0.00189 | Phase: 0.02073 | Deriv: 0.00054 | D: 3.48e-06 cm2/s | Qc: 0.7455 mC
+[2026-12-01 10:11:47,910][INFO] Epoch 2500 | Total: 0.0518 | Data: 0.01460 | Cottrell: 0.00178 | Phase: 0.01945 | Deriv: 0.00057 | D: 3.53e-06 cm2/s | Qc: 0.7466 mC
+[2026-12-01 10:11:51,000][INFO] Epoch 3000 | Total: 0.0495 | Data: 0.01552 | Cottrell: 0.00168 | Phase: 0.01715 | Deriv: 0.00059 | D: 3.58e-06 cm2/s | Qc: 0.7480 mC
+[2026-12-01 10:11:53,811][INFO] Epoch 3500 | Total: 0.0480 | Data: 0.01630 | Cottrell: 0.00159 | Phase: 0.01587 | Deriv: 0.00060 | D: 3.63e-06 cm2/s | Qc: 0.7490 mC
+[2026-12-01 10:11:56,744][INFO] Epoch 4000 | Total: 0.0472 | Data: 0.01657 | Cottrell: 0.00150 | Phase: 0.01563 | Deriv: 0.00058 | D: 3.68e-06 cm2/s | Qc: 0.7489 mC
+[2026-12-01 10:11:59,485][INFO] Epoch 4500 | Total: 0.0457 | Data: 0.01606 | Cottrell: 0.00141 | Phase: 0.01555 | Deriv: 0.00057 | D: 3.73e-06 cm2/s | Qc: 0.7486 mC
+[2026-12-01 10:12:02,147][INFO] Epoch 5000 | Total: 0.0448 | Data: 0.01595 | Cottrell: 0.00133 | Phase: 0.01557 | Deriv: 0.00056 | D: 3.78e-06 cm2/s | Qc: 0.7485 mC
